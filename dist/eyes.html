@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Room 01 · His eyes</title>
+<style>
+:root{color-scheme:dark;background:#101820;color:#edf3f6;font-family:system-ui,sans-serif}
+body{max-width:62rem;margin:auto;padding:clamp(1rem,4vw,2.5rem);line-height:1.5} a{color:#97d8e9}
+h1{line-height:1.08} .grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+section{background:#1a2530;padding:.9rem;border-radius:.5rem;min-width:0}
+canvas{display:block;width:100%;height:auto;background:#0d131a;image-rendering:auto}
+label{display:inline-flex;gap:.6rem;align-items:center;margin:.5rem .85rem .5rem 0;min-height:44px}
+input[type=range]{min-width:8rem}button{font:inherit;padding:.6rem .8rem;margin:.2rem;background:#304650;border:1px solid #55818d;border-radius:.4rem;color:inherit;min-height:44px}
+input[type=number]{max-width:5rem;font:inherit}.grid+.grid{margin-top:1rem} canvas[id$=Fine]{max-width:15rem}.note{color:#b9cbd4;font-size:.94rem}@media(max-width:600px){.grid{gap:.4rem}section{padding:.45rem}h2{font-size:1rem}}
+</style>
+<script type="module" src="./eyes.mjs"></script>
+</head>
+<body>
+<a href="./">Back to Room 01</a> · <a href="./hearing.html">His ears</a>
+<h1>His retinas, live</h1>
+<p>Each eye has a 4096 × 4096 address grid. The eye view sharpens after you stop turning. The detail patch casts fresh rays at individual addresses. Tap a feature in either overview to move the patch.</p>
+<div>
+<label>Gaze <input id="gaze" type="range" min="-55" max="55" value="0"></label>
+<label>Show <select id="mode"><option value="color">Color</option><option value="range">Distance</option><option value="alpha">Opacity</option></select></label>
+<button id="lamp" type="button" aria-pressed="true">Lamp on</button>
+</div>
+<div class="grid">
+<section><h2>Left eye · wide view</h2><canvas id="left" width="96" height="40" aria-label="Right-facing scene from left eye"></canvas></section>
+<section><h2>Right eye · wide view</h2><canvas id="right" width="96" height="40" aria-label="Right-facing scene from right eye"></canvas></section>
+</div>
+<div class="grid">
+<section><h2>Left eye · detail</h2><canvas id="leftFine" width="32" height="32" aria-label="Left eye native address detail"></canvas></section>
+<section><h2>Right eye · detail</h2><canvas id="rightFine" width="32" height="32" aria-label="Right eye native address detail"></canvas></section>
+</div>
+<div>
+<label>Address x <input id="addressX" type="number" min="0" max="4095" step="1" value="2048"></label>
+<label>Address y <input id="addressY" type="number" min="0" max="4095" step="1" value="2048"></label>
+</div>
+<p class="note" id="live" role="status">Looking for the Room 01 tab…</p>
+<p class="note" id="readout">Reading the two retinas…</p>
+<p class="note">Only a small set of decoded observations enters his workspace. Clear or dark pixels do not tell him whether he is seeing air, liquid, gel, or a solid.</p>
+</body>
+</html>

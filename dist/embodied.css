@@ -1,0 +1,253 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #f0ede6;
+  background: #141513;
+  /* Four sizes: notes, body and controls, the presence line, panel titles. */
+  --t-note: 0.8125rem;
+  --t-body: 0.9375rem;
+  --t-lead: 1.0625rem;
+  --t-title: 1.25rem;
+  --panel: #1b1d1a;
+  --raised: #262823;
+  --edge: #46473f;
+  --muted: #b8b5a8;
+  --accent: #ecd4ad;
+  --accent-ink: #21190e;
+  --on-bg: #463220;
+  --on-edge: #d9a361;
+  --on-ink: #ffdda9;
+  --ringing: #e7b46f;
+  --end: #b4513d;
+  --warn: #f0b47a;
+  --focus: #ffc87c;
+  --target: 44px;
+  --inset: clamp(12px, 2.4vw, 24px);
+  --left: max(var(--inset), env(safe-area-inset-left, 0px));
+  --right: max(var(--inset), env(safe-area-inset-right, 0px));
+  --top: max(var(--inset), env(safe-area-inset-top, 0px));
+  --bottom: max(12px, env(safe-area-inset-bottom, 0px));
+  --dock-h: 96px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; overscroll-behavior: none; }
+[hidden] { display: none !important; }
+p { margin: 0; }
+#room { position: relative; width: 100%; height: 100vh; height: 100dvh; overflow: hidden; isolation: isolate; }
+#world { position: absolute; inset: 0; display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+#world:active { cursor: grabbing; }
+#world:focus-visible { outline: 2px solid var(--focus); outline-offset: -3px; }
+#overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.controls { position: absolute; z-index: 2; }
+
+button, input, select { font: inherit; }
+button {
+  min-height: var(--target);
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  padding: 0 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: inherit;
+  background: var(--raised);
+  cursor: pointer;
+  font-size: var(--t-body);
+  font-weight: 600;
+  white-space: nowrap;
+}
+button:disabled { cursor: not-allowed; opacity: 0.6; }
+:where(button, input, select, summary, a, #world):focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+a { color: #dbe6f2; }
+
+/* The person, not the machinery: what he is doing, in plain words. */
+.presence {
+  top: var(--top);
+  left: var(--left);
+  max-width: min(52ch, calc(100% - 340px));
+  pointer-events: none;
+}
+#presence { font-size: var(--t-lead); line-height: 1.35; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); }
+#thought { margin-top: 6px; font-size: var(--t-body); line-height: 1.4; font-style: italic; color: #eadfc8; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); }
+#train { margin-top: 4px; font-size: var(--t-note); line-height: 1.4; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); }
+#train:empty { display: none; }
+#train span + span::before { content: " · "; opacity: 0.6; }
+#notice { margin-top: 4px; font-size: var(--t-note); line-height: 1.4; color: var(--warn); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); }
+
+.room-tools { top: var(--top); right: var(--right); display: flex; gap: 8px; }
+.room-tools button { background: rgba(27, 29, 26, 0.82); }
+#pause[aria-pressed="true"], .toggle[aria-pressed="true"] { color: var(--on-ink); background: var(--on-bg); border-color: var(--on-edge); }
+
+/* Call dock */
+.dock {
+  left: 50%;
+  bottom: var(--bottom);
+  transform: translateX(-50%);
+  width: min(700px, calc(100% - var(--left) - var(--right)));
+  padding: 12px 14px;
+  background: rgba(27, 29, 26, 0.95);
+  border: 1px solid rgba(240, 237, 230, 0.08);
+  border-radius: 12px;
+}
+.dock-status { margin-bottom: 10px; font-size: var(--t-note); line-height: 1.4; }
+.callbar { display: flex; align-items: center; justify-content: space-between; gap: 10px 16px; flex-wrap: wrap; }
+.call-state { min-width: 0; flex: 1 1 220px; }
+#callState { font-size: var(--t-body); font-weight: 600; line-height: 1.3; }
+#callDetail { margin-top: 2px; font-size: var(--t-note); line-height: 1.4; color: var(--muted); }
+body[data-call="ringing"] #callState { color: var(--ringing); }
+body[data-call="answered"] .dock { width: min(940px, calc(100% - var(--left) - var(--right))); }
+body[data-call="answered"] .call-state { flex: 1 1 140px; }
+body[data-call="answered"] #callDetail { font-variant-numeric: tabular-nums; }
+.call-actions { display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
+.call-devices { display: flex; gap: 8px; flex-wrap: wrap; }
+.toggle { padding: 0 12px; gap: 7px; }
+.toggle .state { font-weight: 400; font-size: var(--t-note); color: var(--muted); }
+.toggle .state::after { content: "Off"; }
+.toggle[aria-pressed="true"] .state { color: var(--on-ink); }
+.toggle[aria-pressed="true"] .state::after { content: "On"; }
+#roomMonitor .wave { opacity: 0.3; }
+#roomMonitor[aria-pressed="true"] .wave { opacity: 1; }
+.call-button { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); padding: 0 20px; }
+body[data-call="ringing"] .call-button,
+body[data-call="answered"] .call-button { background: var(--end); border-color: var(--end); color: #fff7f2; }
+.privacy-note { margin-top: 10px; font-size: var(--t-note); line-height: 1.4; color: var(--muted); }
+
+.conversation { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid rgba(240, 237, 230, 0.08); }
+#chatLog {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  max-height: min(180px, 26dvh);
+  overflow: auto;
+  overscroll-behavior: contain;
+  font-size: var(--t-body);
+  line-height: 1.45;
+}
+#chatLog:empty { display: none; }
+#chatLog li { padding: 3px 0; overflow-wrap: anywhere; }
+#chatLog .who { font-weight: 600; }
+#chatLog .them { color: var(--accent); }
+#chatLog .you { color: var(--muted); }
+#talk { display: flex; gap: 8px; }
+#line {
+  flex: 1 1 auto;
+  width: 0;
+  min-width: 0;
+  min-height: var(--target);
+  background: #11120f;
+  color: #f8f5ec;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  padding: 0 12px;
+  font-size: 16px;
+}
+#line::placeholder { color: #9e9b8f; }
+#send { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
+@media (min-width: 901px) {
+  body.inspecting .dock { left: calc((100% - 400px) / 2); width: min(700px, calc(100% - 400px - var(--left) - var(--right))); }
+  body.inspecting .selection { left: calc((100% - 400px) / 2); }
+}
+/* Your camera, while it is on */
+.camera-preview { right: var(--right); bottom: calc(var(--dock-h) + var(--bottom) + 12px); margin: 0; }
+#vid { display: block; width: 128px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; background: var(--panel); transform: scaleX(-1); }
+.camera-preview figcaption { margin-top: 4px; font-size: var(--t-note); color: var(--muted); text-align: right; }
+
+/* Inspector: everything about the simulation rather than the visit. */
+.inspector {
+  position: absolute;
+  z-index: 6;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(400px, 100%);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: max(20px, env(safe-area-inset-top, 0px)) max(20px, env(safe-area-inset-right, 0px)) 28px 20px;
+  background: var(--panel);
+  border-left: 1px solid var(--edge);
+}
+.inspector-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.inspector h2 { margin: 0; font-size: var(--t-title); font-weight: 600; }
+.inspector-lede { margin-top: 6px; font-size: var(--t-note); line-height: 1.45; color: var(--muted); }
+.inspector section, .inspector details { margin-top: 24px; }
+.inspector h3 { margin: 0 0 8px; font-size: var(--t-body); font-weight: 600; }
+.inspector h4 { margin: 14px 0 6px; font-size: var(--t-note); font-weight: 600; color: #e3dfd3; }
+.log { list-style: none; margin: 0; padding: 0; max-height: 168px; overflow: auto; font-size: var(--t-note); line-height: 1.5; color: var(--muted); }
+.log li + li { border-top: 1px solid rgba(240, 237, 230, 0.06); }
+.log:empty::before { content: "Nothing yet."; }
+.inspector p, .readout p { font-size: var(--t-note); line-height: 1.5; color: var(--muted); }
+.inspector p + p { margin-top: 4px; }
+.readout p:empty, .inspector p:empty { display: none; }
+.button-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.inspector .button-row button, .inspector select { min-height: 36px; padding: 0 12px; font-size: var(--t-note); }
+.inspector select { border: 1px solid var(--edge); border-radius: 8px; background: var(--raised); color: inherit; }
+.inspector .sub { margin-top: 14px; font-size: var(--t-note); color: var(--muted); }
+.inspect > summary { display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; }
+.inspect > summary::-webkit-details-marker { display: none; }
+.inspect > summary h3 { margin: 0; }
+.inspect > summary::after { content: ""; width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); }
+.inspect[open] > summary::after { transform: rotate(225deg) translateY(-1px); }
+#mind { width: 100%; height: 170px; display: block; margin: 10px 0; border-radius: 8px; }
+#sensoryEvents { margin: 6px 0 0; padding-left: 18px; font-size: var(--t-note); color: var(--muted); line-height: 1.5; }
+.links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: var(--t-body); }
+.links a { display: inline-flex; min-height: 36px; align-items: center; }
+
+/* Object strip appears only after something in the room is selected. */
+.selection {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: calc(var(--dock-h) + var(--bottom) + 12px);
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 10px;
+  background: rgba(27, 29, 26, 0.95);
+  border-radius: 10px;
+  max-width: calc(100vw - 18px);
+  white-space: nowrap;
+  font-size: var(--t-body);
+}
+.selection span { padding: 0 4px; }
+.watch-only .controls { display: none !important; }
+.reveal-controls { position: absolute; right: var(--right); top: var(--top); z-index: 12; background: rgba(27, 29, 26, 0.82); }
+
+@media (pointer: fine) {
+  :root { --target: 40px; }
+}
+@media (max-width: 600px) {
+  :root { --inset: 12px; }
+  .presence { top: calc(var(--top) + 52px); max-width: calc(100% - var(--left) - var(--right)); }
+  .room-tools { left: var(--left); justify-content: flex-end; }
+  #presence { font-size: var(--t-body); }
+  .room-tools button { padding: 0 12px; }
+  .dock, body[data-call="answered"] .dock { width: calc(100% - 16px); bottom: max(8px, env(safe-area-inset-bottom, 0px)); padding: 12px; }
+  /* Phone call bar: status with the call button beside it, then equal-width toggles. */
+  .callbar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; align-items: center; }
+  .call-actions, .call-devices { display: contents; }
+  .call-state { grid-column: 1 / -1; }
+  #roomMonitor { grid-column: 1 / 3; }
+  .call-button { grid-column: 3 / 5; }
+  body[data-call="answered"] .call-state { grid-column: 1 / 4; }
+  body[data-call="answered"] .call-button { grid-column: 4 / 5; grid-row: 1; padding: 0 8px; }
+  body[data-call="answered"] #roomMonitor { grid-column: auto; }
+  body[data-call="answered"] .toggle { flex-direction: column; gap: 0; min-height: 52px; padding: 4px 2px; white-space: normal; text-align: center; line-height: 1.2; }
+  body[data-call="answered"] .toggle svg { display: none; }
+  body[data-call="answered"] .dock { padding: 12px 10px; }
+  body[data-call="answered"] .callbar { gap: 8px 6px; }
+  body[data-call="answered"] .toggle span:first-of-type { font-size: var(--t-note); white-space: nowrap; }
+  #chatLog { max-height: min(120px, 16dvh); }
+  .inspector { top: auto; left: 0; width: 100%; height: min(80dvh, 100%); border-left: 0; border-top: 1px solid var(--edge); border-radius: 14px 14px 0 0; padding: 18px 16px max(24px, env(safe-area-inset-bottom, 0px)); }
+  #vid { width: 96px; }
+}
+@media (max-height: 460px) {
+  #chatLog { max-height: 70px; }
+  #callDetail { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

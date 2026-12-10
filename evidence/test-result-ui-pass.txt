@@ -1,0 +1,514 @@
+TAP version 13
+# Subtest: washroom is a reachable physical interaction, not a value reset at request time
+ok 1 - washroom is a reachable physical interaction, not a value reset at request time
+  ---
+  duration_ms: 22.534776
+  type: 'test'
+  ...
+# Subtest: stress eases with sleep without requiring it to vanish in one rest
+ok 2 - stress eases with sleep without requiring it to vanish in one rest
+  ---
+  duration_ms: 41.560288
+  type: 'test'
+  ...
+# Subtest: notebook engagement and remaining needs survive a separate apartment save
+ok 3 - notebook engagement and remaining needs survive a separate apartment save
+  ---
+  duration_ms: 21.487016
+  type: 'test'
+  ...
+# Subtest: no pre-reveal plan difference, then measured obstacle and bumped cell alter the next proposal
+ok 4 - no pre-reveal plan difference, then measured obstacle and bumped cell alter the next proposal
+  ---
+  duration_ms: 1.563427
+  type: 'test'
+  ...
+# Subtest: darkness and time leave unknowns instead of clear guarantees
+ok 5 - darkness and time leave unknowns instead of clear guarantees
+  ---
+  duration_ms: 0.13982
+  type: 'test'
+  ...
+# Subtest: when sound floor evidence reaches the goal, the path uses only known cells
+ok 6 - when sound floor evidence reaches the goal, the path uses only known cells
+  ---
+  duration_ms: 0.94784
+  type: 'test'
+  ...
+# Subtest: actual anonymous Room 01 rays drive belief navigation; changing a sealed object does not change proposals
+ok 7 - actual anonymous Room 01 rays drive belief navigation; changing a sealed object does not change proposals
+  ---
+  duration_ms: 11.770147
+  type: 'test'
+  ...
+# Subtest: forearm enabled and muted match until physical contact; only enabled changes the trajectory and remembers
+ok 8 - forearm enabled and muted match until physical contact; only enabled changes the trajectory and remembers
+  ---
+  duration_ms: 87.643896
+  type: 'test'
+  ...
+# Subtest: standing floor generates pressure for heel and sole without collider identity
+ok 9 - standing floor generates pressure for heel and sole without collider identity
+  ---
+  duration_ms: 1.733021
+  type: 'test'
+  ...
+# Subtest: axis-aligned contact normals flip and oriented boxes get world-space normals
+ok 10 - axis-aligned contact normals flip and oriented boxes get world-space normals
+  ---
+  duration_ms: 0.169494
+  type: 'test'
+  ...
+# Subtest: proprioception reads the resident’s joint configuration without scene state
+ok 11 - proprioception reads the resident’s joint configuration without scene state
+  ---
+  duration_ms: 0.101322
+  type: 'test'
+  ...
+# Subtest: playable isolated reach demo uses the real engine and reproduces the paired outcome
+ok 12 - playable isolated reach demo uses the real engine and reproduces the paired outcome
+  ---
+  duration_ms: 85.237685
+  type: 'test'
+  ...
+# Subtest: sustained floor contact carries cold or warm stimulus without revealing material metadata
+ok 13 - sustained floor contact carries cold or warm stimulus without revealing material metadata
+  ---
+  duration_ms: 1.469997
+  type: 'test'
+  ...
+# Subtest: with the trained controller in charge, he walks over and answers a ringing computer
+ok 14 - with the trained controller in charge, he walks over and answers a ringing computer
+  ---
+  duration_ms: 43.360621
+  type: 'test'
+  ...
+# Subtest: the trained controller keeps choosing ordinary actions after the call
+ok 15 - the trained controller keeps choosing ordinary actions after the call
+  ---
+  duration_ms: 119.033857
+  type: 'test'
+  ...
+# Subtest: he finishes a hands-on interaction before going to the ring
+ok 16 - he finishes a hands-on interaction before going to the ring
+  ---
+  duration_ms: 8.361581
+  type: 'test'
+  ...
+# Subtest: he does not get up from sleep to answer
+ok 17 - he does not get up from sleep to answer
+  ---
+  duration_ms: 11.675744
+  type: 'test'
+  ...
+# Subtest: sharp presentation casts 36 times as many real wide-field rays without widening the working retina
+ok 18 - sharp presentation casts 36 times as many real wide-field rays without widening the working retina
+  ---
+  duration_ms: 832.182927
+  type: 'test'
+  ...
+# Subtest: sharp rays have fine geometry/color variation beyond repeating a coarse pixel
+ok 19 - sharp rays have fine geometry/color variation beyond repeating a coarse pixel
+  ---
+  duration_ms: 836.29701
+  type: 'test'
+  ...
+# Subtest: worker transfers independent raster bytes while keeping reusable renderer buffers intact
+ok 20 - worker transfers independent raster bytes while keeping reusable renderer buffers intact
+  ---
+  duration_ms: 217.330337
+  type: 'test'
+  ...
+# Subtest: fixed generator is reproducible and whole groups are held out
+ok 21 - fixed generator is reproducible and whole groups are held out
+  ---
+  duration_ms: 5.829715
+  type: 'test'
+  ...
+# Subtest: prediction rejects a post-cue feature or truth fields; scoring cannot alter its pre-cue estimate
+ok 22 - prediction rejects a post-cue feature or truth fields; scoring cannot alter its pre-cue estimate
+  ---
+  duration_ms: 5.109144
+  type: 'test'
+  ...
+# Subtest: coupling is exactly a tied Bernoulli, and relative phase cannot change these readout probabilities
+ok 23 - coupling is exactly a tied Bernoulli, and relative phase cannot change these readout probabilities
+  ---
+  duration_ms: 3.961014
+  type: 'test'
+  ...
+# Subtest: partial-overload comparison exposes quantum missed support and joint baseline advantage
+ok 24 - partial-overload comparison exposes quantum missed support and joint baseline advantage
+  ---
+  duration_ms: 42.822713
+  type: 'test'
+  ...
+# Subtest: perfect-coupling positive control does not imply an advantage over equivalent classical structure
+ok 25 - perfect-coupling positive control does not imply an advantage over equivalent classical structure
+  ---
+  duration_ms: 26.069765
+  type: 'test'
+  ...
+# Subtest: the actual tabletop casts a floor shadow while other nearby floor stays lit
+ok 26 - the actual tabletop casts a floor shadow while other nearby floor stays lit
+  ---
+  duration_ms: 85.749471
+  type: 'test'
+  ...
+# Subtest: lamp off leaves window illumination and predicts different color at fixed gaze
+ok 27 - lamp off leaves window illumination and predicts different color at fixed gaze
+  ---
+  duration_ms: 0.845185
+  type: 'test'
+  ...
+# Subtest: hearing stores only approximate perception, not sample buffers or source position
+ok 28 - hearing stores only approximate perception, not sample buffers or source position
+  ---
+  duration_ms: 17.818918
+  type: 'test'
+  ...
+# Subtest: stock room: a thirsty resident chooses water, extends an arm, drinks and does not shove table
+ok 29 - stock room: a thirsty resident chooses water, extends an arm, drinks and does not shove table
+  ---
+  duration_ms: 40.962152
+  type: 'test'
+  ...
+# Subtest: near-edge water: an autonomous reach contacts the rim, nudges it and still completes thirst goal
+ok 30 - near-edge water: an autonomous reach contacts the rim, nudges it and still completes thirst goal
+  ---
+  duration_ms: 34.128786
+  type: 'test'
+  ...
+# Subtest: manual input owns both hands even if the controller has no sample
+ok 31 - manual input owns both hands even if the controller has no sample
+  ---
+  duration_ms: 13.512461
+  type: 'test'
+  ...
+# Subtest: handover ends resident contacts without borrowing a fingertip trajectory
+ok 32 - handover ends resident contacts without borrowing a fingertip trajectory
+  ---
+  duration_ms: 27.803665
+  type: 'test'
+  ...
+# Subtest: mid-reach reload recovers a drink without persisting motor interpolation
+ok 33 - mid-reach reload recovers a drink without persisting motor interpolation
+  ---
+  duration_ms: 25.373287
+  type: 'test'
+  ...
+# Subtest: manual frames are never inferred from unrelated or malformed pose data
+ok 34 - manual frames are never inferred from unrelated or malformed pose data
+  ---
+  duration_ms: 0.203555
+  type: 'test'
+  ...
+# Subtest: visible fingertip exactly equals collider pad; all 45 named sites per hand sit on rendered faces
+ok 35 - visible fingertip exactly equals collider pad; all 45 named sites per hand sit on rendered faces
+  ---
+  duration_ms: 6.248508
+  type: 'test'
+  ...
+# Subtest: finger flex moves the visible knuckle and tip receptors, not an independent tracker
+ok 36 - finger flex moves the visible knuckle and tip receptors, not an independent tracker
+  ---
+  duration_ms: 2.611919
+  type: 'test'
+  ...
+# Subtest: all rest-pose finger addresses match rendered landmarks and preserve old IDs
+ok 37 - all rest-pose finger addresses match rendered landmarks and preserve old IDs
+  ---
+  duration_ms: 69.076024
+  type: 'test'
+  ...
+# Subtest: body points attach to actual deformed triangles; the old hand is removed
+ok 38 - body points attach to actual deformed triangles; the old hand is removed
+  ---
+  duration_ms: 40.751516
+  type: 'test'
+  ...
+# Subtest: real local reach routes its physical fingertip into the new mesh-backed workspace
+ok 39 - real local reach routes its physical fingertip into the new mesh-backed workspace
+  ---
+  duration_ms: 49.304193
+  type: 'test'
+  ...
+# Subtest: an exact rendered knee landmark can receive a body-space sensation and win attention
+ok 40 - an exact rendered knee landmark can receive a body-space sensation and win attention
+  ---
+  duration_ms: 44.724339
+  type: 'test'
+  ...
+# Subtest: both eyes get independent 40 × 96 RGBA and quantized optional range buffers
+ok 41 - both eyes get independent 40 × 96 RGBA and quantized optional range buffers
+  ---
+  duration_ms: 45.407962
+  type: 'test'
+  ...
+# Subtest: a covered object cannot change the measurements until revealed
+ok 42 - a covered object cannot change the measurements until revealed
+  ---
+  duration_ms: 43.214459
+  type: 'test'
+  ...
+# Subtest: workspace gets bounded color/range estimates without object IDs, with optional range
+ok 43 - workspace gets bounded color/range estimates without object IDs, with optional range
+  ---
+  duration_ms: 16.260338
+  type: 'test'
+  ...
+# Subtest: phase remains unknown from opacity or a missed ray; separate measured motion tests supply hypotheses
+ok 44 - phase remains unknown from opacity or a missed ray; separate measured motion tests supply hypotheses
+  ---
+  duration_ms: 0.23721
+  type: 'test'
+  ...
+# Subtest: two borrowed buffers are reused instead of adding a retina-sized record to every tick
+ok 45 - two borrowed buffers are reused instead of adding a retina-sized record to every tick
+  ---
+  duration_ms: 11.327432
+  type: 'test'
+  ...
+# Subtest: individual cells on the 4096 grid are actually raycast; moving the tile changes optical returns
+ok 46 - individual cells on the 4096 grid are actually raycast; moving the tile changes optical returns
+  ---
+  duration_ms: 16.648401
+  type: 'test'
+  ...
+# Subtest: the empty room emits a bounded silent binaural recording and no semantic evidence
+ok 47 - the empty room emits a bounded silent binaural recording and no semantic evidence
+  ---
+  duration_ms: 3.764537
+  type: 'test'
+  ...
+# Subtest: left-right acoustic mirroring matches waveform ears and reverses inferred bearing
+ok 48 - left-right acoustic mirroring matches waveform ears and reverses inferred bearing
+  ---
+  duration_ms: 5.523274
+  type: 'test'
+  ...
+# Subtest: turning the resident changes relative bearing without moving the sound
+ok 49 - turning the resident changes relative bearing without moving the sound
+  ---
+  duration_ms: 7.131016
+  type: 'test'
+  ...
+# Subtest: more distance reduces recorded level and postpones the first pressure change
+ok 50 - more distance reduces recorded level and postpones the first pressure change
+  ---
+  duration_ms: 5.872118
+  type: 'test'
+  ...
+# Subtest: solid geometry muffles and reduces brightness even if that surface is not optically visible
+ok 51 - solid geometry muffles and reduces brightness even if that surface is not optically visible
+  ---
+  duration_ms: 9.294347
+  type: 'test'
+  ...
+# Subtest: reflections follow the first arrival, rather than supplying a duplicate hidden source
+ok 52 - reflections follow the first arrival, rather than supplying a duplicate hidden source
+  ---
+  duration_ms: 5.758131
+  type: 'test'
+  ...
+# Subtest: perception ignores simulator identities, labels and coordinates in boundary fixtures
+ok 53 - perception ignores simulator identities, labels and coordinates in boundary fixtures
+  ---
+  duration_ms: 7.264855
+  type: 'test'
+  ...
+# Subtest: new transient synthesis is deterministic and multiple loud sources remain bounded
+ok 54 - new transient synthesis is deterministic and multiple loud sources remain bounded
+  ---
+  duration_ms: 10.898814
+  type: 'test'
+  ...
+# Subtest: fixed rays carry quantized local optical evidence, not world identities or exact positions
+ok 55 - fixed rays carry quantized local optical evidence, not world identities or exact positions
+  ---
+  duration_ms: 2.870953
+  type: 'test'
+  ...
+# Subtest: covered-object paired fixtures agree before true line of sight and diverge only on reveal
+ok 56 - covered-object paired fixtures agree before true line of sight and diverge only on reveal
+  ---
+  duration_ms: 12.20308
+  type: 'test'
+  ...
+# Subtest: sealed contents cannot emit through stale truth-side visible flags
+ok 57 - sealed contents cannot emit through stale truth-side visible flags
+  ---
+  duration_ms: 0.890938
+  type: 'test'
+  ...
+# Subtest: darkness and head pose change optical evidence even when scene truth is unchanged
+ok 58 - darkness and head pose change optical evidence even when scene truth is unchanged
+  ---
+  duration_ms: 0.640469
+  type: 'test'
+  ...
+# Subtest: rigid rotation of eye and equal-width fixture does not leak global yaw or position
+ok 59 - rigid rotation of eye and equal-width fixture does not leak global yaw or position
+  ---
+  duration_ms: 0.809064
+  type: 'test'
+  ...
+# Subtest: workspace refuses raw packets and forged copy, accepts only an estimate from the sensory layer
+ok 60 - workspace refuses raw packets and forged copy, accepts only an estimate from the sensory layer
+  ---
+  duration_ms: 13.707342
+  type: 'test'
+  ...
+# Subtest: small variations and different hidden object IDs create identical tactile evidence
+ok 61 - small variations and different hidden object IDs create identical tactile evidence
+  ---
+  duration_ms: 0.844928
+  type: 'test'
+  ...
+# Subtest: intended reach remains separate from what joints report, never fills an unknown body pose
+ok 62 - intended reach remains separate from what joints report, never fills an unknown body pose
+  ---
+  duration_ms: 9.469038
+  type: 'test'
+  ...
+# Subtest: vision workspace record includes uncertainty from optical returns, not source geometry
+ok 63 - vision workspace record includes uncertainty from optical returns, not source geometry
+  ---
+  duration_ms: 9.451251
+  type: 'test'
+  ...
+# Subtest: one physical trial still distinguishes masked forearm even after sensory approximation
+ok 64 - one physical trial still distinguishes masked forearm even after sensory approximation
+  ---
+  duration_ms: 68.776403
+  type: 'test'
+  ...
+# Subtest: forward only a closed, approximate sensory snapshot, not world coordinates or labels
+ok 65 - forward only a closed, approximate sensory snapshot, not world coordinates or labels
+  ---
+  duration_ms: 3.558224
+  type: 'test'
+  ...
+# Subtest: empty and blocked sensor packets cannot produce an identification or quote oracle data
+ok 66 - empty and blocked sensor packets cannot produce an identification or quote oracle data
+  ---
+  duration_ms: 0.984284
+  type: 'test'
+  ...
+# Subtest: lost visual return becomes recalled, with explicit uncertainty, then expires
+ok 67 - lost visual return becomes recalled, with explicit uncertainty, then expires
+  ---
+  duration_ms: 0.558491
+  type: 'test'
+  ...
+# Subtest: real-shaped Interior sensation enters preview without creating a motor or speech capability
+ok 68 - real-shaped Interior sensation enters preview without creating a motor or speech capability
+  ---
+  duration_ms: 7.752985
+  type: 'test'
+  ...
+# Subtest: unknown references, tool payloads, and unsupported output shapes fall back to known text
+ok 69 - unknown references, tool payloads, and unsupported output shapes fall back to known text
+  ---
+  duration_ms: 0.548616
+  type: 'test'
+  ...
+# Subtest: private diagnostics are bounded and excluded from the generator, spoken reply, and caller data
+ok 70 - private diagnostics are bounded and excluded from the generator, spoken reply, and caller data
+  ---
+  duration_ms: 0.798106
+  type: 'test'
+  ...
+# Subtest: timeouts, concurrent calls and generated turn budget cannot trigger retries
+ok 71 - timeouts, concurrent calls and generated turn budget cannot trigger retries
+  ---
+  duration_ms: 11.070738
+  type: 'test'
+  ...
+# Subtest: a stuck generator never allows a pile-up of unfinished invocations
+ok 72 - a stuck generator never allows a pile-up of unfinished invocations
+  ---
+  duration_ms: 11.257442
+  type: 'test'
+  ...
+# Subtest: bounds, future inputs and secret text fail before reaching the generator
+ok 73 - bounds, future inputs and secret text fail before reaching the generator
+  ---
+  duration_ms: 0.717818
+  type: 'test'
+  ...
+# Subtest: actual simulation walk produces aligned sight, hearing and body, then hearing expires
+ok 74 - actual simulation walk produces aligned sight, hearing and body, then hearing expires
+  ---
+  duration_ms: 438.431888
+  type: 'test'
+  ...
+# Subtest: stationary walk pose and a large position jump do not synthesize a step
+ok 75 - stationary walk pose and a large position jump do not synthesize a step
+  ---
+  duration_ms: 96.494664
+  type: 'test'
+  ...
+# Subtest: hearing dialogue ignores labels, downgrades direction, and separates recall
+ok 76 - hearing dialogue ignores labels, downgrades direction, and separates recall
+  ---
+  duration_ms: 0.940849
+  type: 'test'
+  ...
+# Subtest: audio monitor is muted by default, bounded, and mute stops in-flight audio
+ok 77 - audio monitor is muted by default, bounded, and mute stops in-flight audio
+  ---
+  duration_ms: 2.411366
+  type: 'test'
+  ...
+# Subtest: no push ability or table affordance is exposed; stock policy leaves the table still
+ok 78 - no push ability or table affordance is exposed; stock policy leaves the table still
+  ---
+  duration_ms: 33.50661
+  type: 'test'
+  ...
+# Subtest: rig swept in air generates no load or table motion
+ok 79 - rig swept in air generates no load or table motion
+  ---
+  duration_ms: 5.142103
+  type: 'test'
+  ...
+# Subtest: light physical fingertip contact under floor friction leaves table still
+ok 80 - light physical fingertip contact under floor friction leaves table still
+  ---
+  duration_ms: 6.277298
+  type: 'test'
+  ...
+# Subtest: centered two-hand push slides, carrying objects on the tabletop
+ok 81 - centered two-hand push slides, carrying objects on the tabletop
+  ---
+  duration_ms: 7.032802
+  type: 'test'
+  ...
+# Subtest: off-center push applies a turning moment, and geometry follows the same rotation
+ok 82 - off-center push applies a turning moment, and geometry follows the same rotation
+  ---
+  duration_ms: 20.012555
+  type: 'test'
+  ...
+# Subtest: an obstacle blocks a real hand push without overlapping the tabletop
+ok 83 - an obstacle blocks a real hand push without overlapping the tabletop
+  ---
+  duration_ms: 31.079809
+  type: 'test'
+  ...
+# Subtest: a sample that teleports into the surface cannot move the table
+ok 84 - a sample that teleports into the surface cannot move the table
+  ---
+  duration_ms: 0.60926
+  type: 'test'
+  ...
+1..84
+# tests 84
+# suites 0
+# pass 84
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4834.147318

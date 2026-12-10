@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Room 01 · Reach test</title>
+<style>
+:root{color-scheme:dark;background:#191d23;color:#edf0f4;font-family:system-ui,sans-serif}
+body{margin:auto;max-width:62rem;padding:clamp(1rem,4vw,2rem);line-height:1.5}
+a{color:#9fdee7} h1{line-height:1.05;margin:.7rem 0}.controls{display:flex;flex-wrap:wrap;gap:.55rem;margin:1rem 0}
+button{color:inherit;background:#293742;border:1px solid #55717f;border-radius:.45rem;padding:.60rem .8rem;min-height:44px;font:inherit;font-weight:600}
+button:disabled{opacity:.55} .views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+article{background:#222a31;border:1px solid #424f56;border-radius:.65rem;padding:.8rem}
+canvas{width:100%;height:auto;display:block;background:#151c22;border-radius:.35rem} h2{font-size:1.15rem;margin:.1rem 0 .55rem}
+.output{font-variant-numeric:tabular-nums;min-height:4.5rem}.note{color:#bac6cf;font-size:.96rem}
+@media(max-width:640px){.views{grid-template-columns:1fr}}
+</style>
+<script type="module" src="./reach-lab.mjs"></script>
+</head>
+<body>
+<a href="./">Back to Room 01</a>
+<h1>Does touch change the reach?</h1>
+<p>Same room, resident, and goal in both panels. The only difference is whether forearm pressure reaches his motor controller.</p>
+<div class="controls">
+<button id="run" disabled>Run both reaches</button><button id="again" disabled>Repeat with remembered movement</button>
+</div>
+<p id="status" role="status">Loading the local resident controller…</p>
+<div class="views">
+<article><h2>Forearm sensor on</h2><canvas id="onModel" width="540" height="300" aria-label="Side view of the reach with sensation"></canvas><p id="onInfo" class="output"></p><p id="onSense" class="note"></p></article>
+<article><h2>Forearm sensor muted</h2><canvas id="offModel" width="540" height="300" aria-label="Side view of the same reach with the sensor muted"></canvas><p id="offInfo" class="output"></p><p id="offSense" class="note"></p></article>
+</div>
+<p class="note">This is an instrumented view of the simulator, not cinematic gameplay. It does not read or write your normal resident’s save. When pressure triggers a safety adjustment, the sensor-on panel marks the contact and shows the revised reach. The remembered trial starts from the same scene with only the learned movement bias carried forward.</p>
+</body>
+</html>

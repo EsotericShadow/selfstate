@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Room 01 · His ears</title>
+<style>
+:root{color-scheme:dark;background:#101820;color:#ebf2f5;font-family:system-ui,sans-serif}
+body{max-width:58rem;margin:auto;padding:clamp(1rem,4vw,2.2rem);line-height:1.5}
+a{color:#9bd9e8}h1{line-height:1.12}
+button,select{font:inherit;padding:.6rem .75rem;margin:.24rem;background:#283b48;border:1px solid #577681;border-radius:.4rem;color:inherit;min-height:44px}
+label{display:inline-flex;gap:.45rem;align-items:center;min-height:44px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+article{background:#1b2933;padding:.75rem;border-radius:.45rem}
+canvas{width:100%;height:auto;display:block;background:#0e161c}
+output{display:block;font-size:1.14rem;margin:1rem 0}
+.note{color:#b8ccd6;font-size:.95rem}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+</style>
+<script type="module" src="./hearing.mjs"></script>
+</head>
+<body>
+<a href="./">Room 01</a> · <a href="./eyes.html">His eyes</a>
+<h1>What reaches his ears?</h1>
+<p>Each test sends the same tap from a different place. Compare what the two ears receive and what he can infer.</p>
+<div>
+<button id="leftTap" type="button">Tap on his left</button>
+<button id="rightTap" type="button">Tap on his right</button>
+<button id="blockedTap" type="button">Same right tap behind a barrier</button>
+</div>
+<label><input type="checkbox" id="monitor"> Play what his ears receive (headphones help)</label>
+<output id="estimate" role="status">Choose a tap to try it.</output>
+<div class="grid"><article><h2>Left ear</h2><canvas id="left" width="560" height="168" aria-label="Signal arriving at the left ear"></canvas></article><article><h2>Right ear</h2><canvas id="right" width="560" height="168" aria-label="Signal arriving at the right ear"></canvas></article></div>
+<p class="note">The monitor plays a simulation, not your microphone. It can stay silent while the resident still hears the test. The workspace gets an estimate, not the source name or position.</p>
+</body>
+</html>

@@ -1,0 +1,219 @@
+[
+  {
+    "tick": 18,
+    "eyes": {
+      "tick": 1,
+      "count": 49
+    },
+    "bodyTick": 10,
+    "bearing": "near-center",
+    "confidence": 0.65,
+    "events": [
+      {
+        "tick": 1,
+        "channels": [
+          "Sight",
+          "Touch",
+          "Body"
+        ],
+        "sound": null
+      },
+      {
+        "tick": 18,
+        "channels": [
+          "Hearing"
+        ],
+        "sound": "near-center"
+      }
+    ]
+  },
+  {
+    "tick": 32,
+    "eyes": {
+      "tick": 19,
+      "count": 49
+    },
+    "bodyTick": 28,
+    "bearing": "near-center",
+    "confidence": 0.65,
+    "events": [
+      {
+        "tick": 1,
+        "channels": [
+          "Sight",
+          "Touch",
+          "Body"
+        ],
+        "sound": null
+      },
+      {
+        "tick": 18,
+        "channels": [
+          "Hearing"
+        ],
+        "sound": "near-center"
+      },
+      {
+        "tick": 19,
+        "channels": [
+          "Sight",
+          "Touch",
+          "Body"
+        ],
+        "sound": null
+      },
+      {
+        "tick": 32,
+        "channels": [
+          "Hearing"
+        ],
+        "sound": "near-center"
+      }
+    ]
+  },
+  {
+    "tick": 48,
+    "eyes": {
+      "tick": 37,
+      "count": 49
+    },
+    "bodyTick": 46,
+    "bearing": "near-center",
+    "confidence": 0.65,
+    "events": [
+      {
+        "tick": 1,
+        "channels": [
+          "Sight",
+          "Touch",
+          "Body"
+        ],
+        "sound": null
+      },
+      {
+        "tick": 18,
+        "channels": [
+          "Hearing"
+        ],
+        "sound": "near-center"
+      },
+      {
+        "tick": 19,
+        "channels": [
+          "Sight",
+          "Touch",
+          "Body"
+        ],
+        "sound": null
+      },
+      {
+        "tick": 32,
+        "channels": [
+          "Hearing"
+        ],
+        "sound": "near-center"
+      },
+      {
+        "tick": 37,
+        "channels": [
+          "Sight",
+          "Touch",
+          "Body"
+        ],
+        "sound": null
+      },
+      {
+        "tick": 48,
+        "channels": [
+          "Hearing"
+        ],
+        "sound": "near-center"
+      }
+    ]
+  },
+  {
+    "tick": 75,
+    "eyes": {
+      "tick": 73,
+      "count": 49
+    },
+    "bodyTick": 73,
+    "bearing": "right",
+    "confidence": 0.8,
+    "events": [
+      {
+        "tick": 1,
+        "channels": [
+          "Sight",
+          "Touch",
+          "Body"
+        ],
+        "sound": null
+      },
+      {
+        "tick": 18,
+        "channels": [
+          "Hearing"
+        ],
+        "sound": "near-center"
+      },
+      {
+        "tick": 19,
+        "channels": [
+          "Sight",
+          "Touch",
+          "Body"
+        ],
+        "sound": null
+      },
+      {
+        "tick": 32,
+        "channels": [
+          "Hearing"
+        ],
+        "sound": "near-center"
+      },
+      {
+        "tick": 37,
+        "channels": [
+          "Sight",
+          "Touch",
+          "Body"
+        ],
+        "sound": null
+      },
+      {
+        "tick": 48,
+        "channels": [
+          "Hearing"
+        ],
+        "sound": "near-center"
+      },
+      {
+        "tick": 55,
+        "channels": [
+          "Sight",
+          "Touch",
+          "Body"
+        ],
+        "sound": null
+      },
+      {
+        "tick": 73,
+        "channels": [
+          "Sight",
+          "Touch",
+          "Body"
+        ],
+        "sound": null
+      },
+      {
+        "tick": 75,
+        "channels": [
+          "Hearing"
+        ],
+        "sound": "right"
+      }
+    ]
+  }
+]
